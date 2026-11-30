@@ -1,5 +1,4 @@
 {
-  "autoGenerateVb": true,
-  "runOnWeb": false,
-  "useLegacyVbConverter": true
+  "autoGenerateVb": false,
+  "runOnWeb": false
 }
